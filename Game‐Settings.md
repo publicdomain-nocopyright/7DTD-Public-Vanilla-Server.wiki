@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0"?>
 <ServerSettings>
 	<!-- GENERAL SERVER SETTINGS -->
@@ -136,3 +137,4 @@
 	<!-- You can use console commands to change at least some of them in-game. -->
 	<!-- setgamepref BedrollDeadZoneSize 30 -->
 </ServerSettings>
+```
