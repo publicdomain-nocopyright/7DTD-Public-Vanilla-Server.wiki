@@ -14,5 +14,5 @@ Press Ok.
 <img width="688" height="387" alt="image" src="https://github.com/user-attachments/assets/92903410-c73a-414f-92f1-556065ed1858" />
 Press to Continue the game, select this map and press START.
 
-<img width="688" height="387" alt="image" src="https://github.com/user-attachments/assets/464b64fd-92f2-4e88-ab89-c3ee4efb67b4" />
+<img width="688" height="387" alt="image" src="https://github.com/user-attachments/assets/464b64fd-92f2-4e88-ab89-c3ee4efb67b4" />  
 Here we go, the previous map of Vanilla Server playable as Single Player.
