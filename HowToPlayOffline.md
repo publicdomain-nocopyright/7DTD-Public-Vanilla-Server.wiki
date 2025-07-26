@@ -16,6 +16,8 @@ Press Ok.
 
 Press to Continue the game, select this map and press START.
 
+TIP: For server settings look at [Vanilla Server Game Settings](https://github.com/publicdomain-nocopyright/7DTD-Public-Vanilla-Server/wiki/Game%E2%80%90Settings) 
+
 <img width="688" height="387" alt="image" src="https://github.com/user-attachments/assets/464b64fd-92f2-4e88-ab89-c3ee4efb67b4" />  
 
 Here we go, the previous map of Vanilla Server playable as Single Player.
