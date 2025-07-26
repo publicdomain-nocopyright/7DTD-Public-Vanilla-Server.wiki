@@ -8,11 +8,11 @@ Copy **Saves** to`%APPDATA%\7DaysToDie\Saves`
 Copy **GeneratedWorlds** to `C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Data\Worlds`  
 Copy **Mods** to `C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Mods`  
 
-<img width="1376" height="774" alt="image" src="https://github.com/user-attachments/assets/eb556faa-740b-417e-9c5b-d783c64c66a1" />
+<img width="688" height="387" alt="image" src="https://github.com/user-attachments/assets/eb556faa-740b-417e-9c5b-d783c64c66a1" />
 Press Ok.
 
-<img width="1376" height="774" alt="image" src="https://github.com/user-attachments/assets/92903410-c73a-414f-92f1-556065ed1858" />
+<img width="688" height="387" alt="image" src="https://github.com/user-attachments/assets/92903410-c73a-414f-92f1-556065ed1858" />
 Press to Continue the game, select this map and press START.
 
-<img width="1376" height="774" alt="image" src="https://github.com/user-attachments/assets/464b64fd-92f2-4e88-ab89-c3ee4efb67b4" />
+<img width="688" height="387" alt="image" src="https://github.com/user-attachments/assets/464b64fd-92f2-4e88-ab89-c3ee4efb67b4" />
 Here we go, the previous map of Vanilla Server playable as Single Player.
