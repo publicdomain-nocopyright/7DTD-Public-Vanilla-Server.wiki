@@ -9,6 +9,8 @@ Copy **Saves** to`%APPDATA%\7DaysToDie\Saves`
 Copy **GeneratedWorlds** to `C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Data\Worlds`  
 Copy **Mods** to `C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Mods`  
 
+Start the 7 Days to Die game.
+
 <img width="688" height="387" alt="image" src="https://github.com/user-attachments/assets/eb556faa-740b-417e-9c5b-d783c64c66a1" />
 
 Press Ok.
