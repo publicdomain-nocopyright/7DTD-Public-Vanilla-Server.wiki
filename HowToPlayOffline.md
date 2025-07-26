@@ -1,7 +1,7 @@
 ## Playing the Vanilla Server in Single Player.
 
 
-**Download latest Vanilla Server Backup .zip archive file.**  
+**Download latest Vanilla Server Backup `.zip` archive file.**  
  https://github.com/publicdomain-nocopyright/7DTD-Vanilla-Server-PVE/releases/
 
 
