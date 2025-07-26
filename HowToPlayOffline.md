@@ -1,11 +1,9 @@
-Playing the Vanilla Server Single Player.
+# Playing the Vanilla Server Single Player.
 
 
-**Download Vanilla Server Backup**   
-<https://github.com/publicdomain-nocopyright/7DTD-Vanilla-Server-PVE/releases/tag/Vanilla-Server-2.0_2025-06-27_19-14-23>
+**Download latest Vanilla Server Backup .zip archive file.**  
+ https://github.com/publicdomain-nocopyright/7DTD-Vanilla-Server-PVE/releases/
 
-For latest Vanilla Server Backup look up here.  
-https://github.com/publicdomain-nocopyright/7DTD-Vanilla-Server-PVE/releases/
 
 Copy **Saves** to`%APPDATA%\7DaysToDie\Saves`  
 Copy **GeneratedWorlds** to `C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Data\Worlds`  
