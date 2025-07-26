@@ -1,4 +1,4 @@
-# Playing the Vanilla Server Single Player.
+## Playing the Vanilla Server Single Player.
 
 
 **Download latest Vanilla Server Backup .zip archive file.**  
